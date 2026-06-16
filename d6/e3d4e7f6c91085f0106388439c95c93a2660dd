@@ -1,0 +1,19 @@
+Casks/o/open-design.rb
+  s_4889c56be11c61::t_edebf09d8c239a 1-20,22-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "d6e3d4e7f6c91085f0106388439c95c93a2660dd",
+  "prompts": {},
+  "sessions": {
+    "s_4889c56be11c61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd0cacdf-5762-4650-8575-9b2872d6b652",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Elie BRUNO <contact@eliebruno.com>"
+    }
+  }
+}
